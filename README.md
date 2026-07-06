@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-Live app link:
+Live app link: https://should-this-loan-be-approved-or-denied.streamlit.app/
 
 ## Project Statement
 
