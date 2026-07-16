@@ -6,7 +6,7 @@ Live app link: https://should-this-loan-be-approved-or-denied.streamlit.app/
 
 ## Project Statement
 
-This project predicts whether a business loan application should be **approved** or **denied** using historical SBA loan data. The goal is to build an end-to-end machine learning application where users can choose a model, enter business and loan details, receive a prediction, and get a short AI-generated explanation for why the loan may be approved or denied.
+This project combines **data analytics** and **machine learning** to understand historical SBA loan behavior and predict whether a business loan application should be **approved** or **denied**. The goal is to build an end-to-end solution where the dataset is first explored through analytics, then used for model training, prediction, deployment, and AI-powered explanation.
 
 The final application is built with **Streamlit** and includes three model choices:
 
@@ -15,6 +15,8 @@ The final application is built with **Streamlit** and includes three model choic
 - XGBoost
 
 After selecting a model, the selected model is trained on the full cleaned dataset, tested using a train-test split, and then used to predict the user's loan approval result.
+
+The project also includes an SBA data analytics dashboard that presents visual insights from the loan dataset before the machine learning prediction stage.
 
 
 ## Preview
@@ -26,6 +28,8 @@ After selecting a model, the selected model is trained on the full cleaned datas
 ![Prediction](images/prediction.png)
 
 ![AI Explanation](images/preview-3-prediction-chatbot.png)
+
+![SBA Data Analytics Dashboard](images/SBA_Dashboard.jpg)
 
 
 ## Problem Overview
@@ -84,8 +88,9 @@ The project was built through the following machine learning workflow:
 11. Accuracy checking
 12. Streamlit app development
 13. Groq LLM chatbot integration
-14. Local testing
-15. Deployment preparation
+14. Data analytics dashboard creation
+15. Local testing
+16. Deployment preparation
 
 ## Data Collection
 
@@ -245,6 +250,35 @@ During analysis, the dataset was inspected to understand:
 - Approved vs denied loan patterns
 
 This helped decide which features should be used for prediction and which columns should be removed.
+
+## Data Analytics Dashboard
+
+Along with the machine learning prediction app, this project also includes a data analytics dashboard to present business insights from the SBA loan dataset.
+
+![SBA Data Analytics Dashboard](images/SBA_Dashboard.jpg)
+
+The dashboard gives a visual summary of important loan patterns and helps explain the business side of the dataset before moving into model building.
+
+The analytics part focuses on:
+
+- Understanding overall loan distribution
+- Comparing approved and denied loan behavior
+- Reviewing loan amount patterns
+- Exploring business and industry-level trends
+- Observing employee, job creation, and job retention patterns
+- Studying SBA guarantee amounts
+- Looking at recession-related loan behavior
+- Presenting insights in a clear visual format for business users
+
+This analytics layer is important because the machine learning model should not be treated like a black box. Before training models, the data needs to be understood from a business and statistical perspective. The dashboard helps communicate those patterns to non-technical users, managers, recruiters, and decision-makers.
+
+The dashboard supports the project by showing:
+
+- What kind of loan records are present in the dataset
+- Which variables may influence loan outcomes
+- How different loan features are distributed
+- Why certain features were selected for model training
+- How raw data was converted into business insight before prediction
 
 ## Model Selection
 
@@ -566,6 +600,7 @@ This project covers the complete machine learning lifecycle:
 - Data cleaning
 - Feature engineering
 - Exploratory analysis
+- Data analytics dashboard creation
 - Model selection
 - Model training
 - Train-test splitting
@@ -576,5 +611,3 @@ This project covers the complete machine learning lifecycle:
 - Streamlit deployment preparation
 
 The final result is a usable web application where end users can choose a model, enter business loan details, predict loan approval status, and ask follow-up questions about the result.
-
-
